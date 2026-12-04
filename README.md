@@ -21,4 +21,4 @@ Dalam pengerjaan. Rencana kerja ada di tab Issues.
 
 ## Rahasia
 
-Connection string database disimpan di file .env lokal (tidak masuk repo). Lihat .env.example untuk bentuknya.
+Connection string database disimpan di file .env lokal (tidak masuk repo). Buat file `.env` di folder proyek berisi satu baris `DATABASE_URL=` diikuti connection string dari Neon. File itu tidak masuk repo (ada di `.gitignore`).
